@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montenegrin+Gothic+One&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: "Montenegrin Gothic One", serif;
+}
+.navsection{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: olivedrab;
+  height:100px;
+  padding:0px 100px;
+}
+/* .authform{
+  border: 1px solid black;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+.formsection{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width:100vw;
+  max-width: 40%;
+  height: 500px;
+  border:1px solid red;
+}
+.formsection input{
+  width:100%;
+  height:2rem;
+}
+.formsection button{
+  padding:10px 50px;
+  background: blue;
+  color:white;
+}
+.formsection h2{
+  margin-bottom: 25px;
+} */
+
+
+
+
+
+
+/* Full page background */
+
+/* Login card */
+.body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.authform {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  width: 380px;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Login heading */
+.formsection h2 {
+  text-align: center;
+  font-size: 30px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* Input sections */
+.formsection > div {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.formsection h3 {
+  margin: 0 0 8px 2px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Input fields */
+.formsection input {
+  width: 100%;
+  height: 45px;
+  padding: 0 14px;
+  box-sizing: border-box;
+
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+
+  font-size: 15px;
+  color: #333;
+
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Placeholder */
+.formsection input::placeholder {
+  color: #aaa;
+}
+
+/* Input focus */
+.formsection input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+/* Login button */
+.formsection button {
+  width: 100%;
+  height: 48px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button hover */
+.formsection button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(102, 126, 234, 0.35);
+}
+
+/* Button click */
+.formsection button:active {
+  transform: translateY(0);
+}
+
+/* Mobile responsive */
+@media (max-width: 500px) {
+  .authform {
+    width: 85%;
+    padding: 25px;
+  }
+}
+.product{
+  display:flex;
+}
+.card{
+  display:flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  height: 320px;
+  border:3px solid rgb(210, 207, 207);
+  border-radius: 15px;
+  /* background-color: rgb(210, 207, 207); */
+  padding-top:20px;
+  box-shadow: 14px 9px 10px -7px rgba(0, 0, 0, 0.2);
+}
+.parent{
+  border: 1px solid black;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 10px; 
+  padding: 50px;
+}
+.product img{
+  border-radius: 10px;
+}
+.btn{
+  display:flex;
+  gap:10px;
+}
+.btn button{
+  width:100px;
+  height:40px;
+  border-radius:5px;
+}
